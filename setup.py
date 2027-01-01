@@ -7,5 +7,12 @@ setup(
     author_email='sam.m.lapp@gmail.com',
     packages=find_packages(),#exclude=('heuristic_bursts', 'tests', 'wec'))
     include_package_data = True,
-    install_requires=["pandas>=0.23.0","matplotlib>=2.2.2","numpy>=1.14.3","setuptools>=40.6.3","scipy>=1.1.0"],
+    python_requires=">=3.10",
+    install_requires=[
+        "pandas>=2.2.3",
+        "matplotlib>=3.10.8",
+        "numpy>=1.26.4",
+        "setuptools>=84.2.1",
+        "scipy>=1.15.3",
+    ],
 )
