@@ -15,13 +15,13 @@ innovative (radical change).
 
 Use the package manager [pip](https://pip.pypa.io/en/stable/) to install kaboom from Github.
 
-KABOOM has been tested with python 3.6.7. We recommend creating a new Anaconda environment before installing KABOOM. The code below assumes you have [Anaconda](https://docs.anaconda.com/anaconda/install/).
+The maintained dependencies require Python 3.10 or newer. The original study used Python 3.6.7 and the dependencies recorded in the study-era commits. We recommend creating a new Anaconda environment before installing KABOOM. The code below assumes you have [Anaconda](https://docs.anaconda.com/anaconda/install/).
 
 ```bash
-conda create -n kaboomEnvironment python=3.6
+conda create -n kaboomEnvironment python=3.12
 source activate kaboomEnvironment
 conda install pip
-pip install git+http://github.com/THREDgroup/kaboom.git 
+pip install git+https://github.com/THREDgroup/kaboom.git
 ```
 
 If you still have package issues, tell pip to install the specific versions of packages listed in kaboom/requirements.txt. In the example below, you'll need to replace "/path/to" in the command below with the path to requirements.txt on your computer. 
